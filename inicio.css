@@ -1,5 +1,11 @@
-@import url('https://fonts.googleapis.com/css2?family=Averia+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Averia+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap'); 
+/* texto paragrafo */
 
+@import url('https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,200..900;1,200..900&display=swap');
+/* font header */
+
+@import url('https://fonts.googleapis.com/css2?family=Agbalumo&display=swap');
+/* Titulo */
 *{
     margin: 0%;
     padding: 0%;
@@ -12,6 +18,35 @@ body{
     
     background-repeat: no-repeat;
 }
+p{
+    text-align: center;
+    text-decoration: none;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 20px;
+}
+
+h1{
+    
+    font-family: "Agbalumo", system-ui;
+    font-weight: 400;
+    font-size: 50px;
+    text-align: center;
+}
+
+h2{
+    font-family: "Agbalumo", system-ui;
+    font-weight: 400;
+    font-size: 40px;
+}
+
+h3{
+    font-family: "Agbalumo", system-ui;
+    font-weight: 400;
+    font-size: 25px;
+}
+
 header{
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -86,6 +121,10 @@ a:hover{
 
     cursor: pointer;
     max-width: 100%;
+
+    font-family: "Mona Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
 }
 
 #bAgendar:hover{
@@ -119,16 +158,6 @@ a:hover{
     z-index: -1;
 }
 
-p{
-    font-family: "Averia Libre", system-ui;
-  font-weight: 300;
-  font-style: normal;
-}
-
-main{
-    
-}
-
 /* acabador de felicidade */
 .container-slider {
   display: flex;
@@ -138,6 +167,9 @@ main{
   justify-content: center;
   gap: 50px;
   
+  background-color: #70394c36;
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
 }
 
 .container-images h2{
@@ -151,6 +183,7 @@ main{
     width: 1200px;
     min-width: 900px; /* Largura total para caberem 3 fotos confortavelmente */
     overflow: hidden; /* Esconde as fotos que estão fora da área visível */
+    
 }
 
 .slider-track {
@@ -422,8 +455,9 @@ footer{
 
     header {
         grid-template-columns: 1fr;
-        align-items: center;
+        align-items: flex-start;
         justify-content: center;
+        height: auto;
         font-size: 12px;
         padding: 10px;
         gap: 10px;
@@ -431,17 +465,18 @@ footer{
     }
 
     header img {
-        width: 85px;
+        width: 150px;
+        margin-left: 300px;
     }
 
     nav {
         display: flex;
         flex-wrap: wrap;
-        justify-content: center;
+        
         align-items: center;
         gap: 15px;
-        margin: 0;
-        font-size: 13px;
+        margin-top: 10px;
+        font-size: 20px;
     }
 
     nav a {
@@ -452,18 +487,18 @@ footer{
 
     #bAgendar {
         position: absolute;
-        top: 300px;
+        top: 600px;
         left: 50%;
         transform: translateX(-50%);
-        width: 180px;
-        height: 45px;
-        font-size: 16px;
+        width: 270px;
+        height: 90px;
+        font-size: 40px;
         z-index: 2;
     }
 
     #bAgendar:hover {
-        font-size: 17px;
-        transform: translateX(-50%) scale(1.05);
+        font-size: 30px;
+        transform: translateX(-50%) scale(1.1);
     }
 
     /* BANNER */
@@ -471,7 +506,7 @@ footer{
     #banner {
         display: block;
         width: 100%;
-        height: 55vh;
+        height: 100vh;
         object-fit: cover;
         object-position: center;
         bottom: 0;
@@ -492,37 +527,51 @@ footer{
 
     .criadorar {
         flex-direction: column;
-        align-items: center;
+        align-self: flex-start;
         justify-content: center;
         width: 100%;
         height: auto;
         gap: 25px;
-        margin: 0;
+        margin-top: 250px;
+        margin-bottom: 50px;
+        transform: scale(1.2);
     }
 
     .criadorar img {
         width: 75%;
         max-width: 280px;
         height: 350px;
+        
     }
 
     .descrição {
         width: 100%;
         height: auto;
         font-size: 22px;
-        gap: 25px;
+        
         align-items: center;
         text-align: center;
     }
 
     .descrição h2 {
         align-self: center;
+        font-size: 100px;
+        position: relative;
+        top: -550px;
     }
 
     .descrição p {
         width: 100%;
         max-width: 350px;
         text-align: center;
+
+        margin-left: 50%;
+        transform: translateX(-50%);
+
+        position: relative;
+        top: -150px;
+
+        font-size: 50px;
     }
 
     .descrição button {
@@ -530,6 +579,15 @@ footer{
         width: 160px;
         height: 50px;
         font-size: 16px;
+        transform: scale(1.4);
+
+        position: relative;
+        top: -100px;
+    }
+
+    .descrição button:hover {
+        font-size: 20px;
+        transform: scale(1.7);
     }
 
     /* CARROSSEL */
@@ -538,10 +596,11 @@ footer{
         width: 100%;
         min-height: auto;
         gap: 8px;
+        margin-bottom: 150px;
     }
 
     .container-images {
-        width: calc(100% - 90px);
+        width: calc(100% - 100px);
         min-width: 0;
         max-width: 100%;
     }
@@ -581,7 +640,9 @@ footer{
         height: auto;
         min-height: 280px;
         padding: 20px;
+        margin-bottom: 100px;
         gap: 15px;
+        transform: scale(1.2);
     }
 
     .avaliacao {
@@ -616,11 +677,12 @@ footer{
     }
 
     footer h2 {
-        font-size: 25px;
+        font-size: 40px;
     }
 
     #nada img {
         width: 45px;
+        transform: scale(1.5);
     }
 
 }

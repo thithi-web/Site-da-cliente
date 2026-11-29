@@ -34,6 +34,14 @@ h1{
     font-weight: 400;
     font-size: 50px;
 }
+
+h4{
+    text-align: center;
+    font-family: "Agbalumo", system-ui;
+    font-weight: bold;
+    font-size: 30px;
+
+}
 header{
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -196,11 +204,25 @@ footer{
     padding-top: 20px;
     font-size: 30px;
     width: auto;
-    height: 200px;
+    height: 40vh;
     background-color: #70394c;
+    color: #f8f3f0;
+    line-height: 50px;
+}
+#nada img{
+    width: 100px;
+    
+}
+
+#nada img:hover{
+    transform: translatey(-20px);
+    transform: translateX(0px);
+    transition: 0.2s ease-in-out;
+    transform: scale(1.1);
 }
 
 @media(max-width:480px) {
+
 /* CABEÇALHO */
     html, body {
         width: 100%;
@@ -208,6 +230,10 @@ footer{
         overflow-x: hidden;
         margin: 0;
         padding: 0;
+    }
+
+    h1{
+        font-size: 40px;
     }
 
   header {
@@ -242,14 +268,47 @@ footer{
         padding: 6px 8px;
     }
 
-    .primeiro{
+    #primeiro{
         display: flex;
         flex-direction: column;
-        margin-top: 50px;
-        margin-bottom: 20px;
+        align-items: center;
+        justify-content: center;
+        
+        margin-bottom: 100px;
         height: auto;
-        padding: 10px 10px;
+        padding: 25px;
+        
     }
+    .tamanho{
+        width: 350px;
+        height: 400px;
+    }
+
+    .brow, .sob{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        padding: 25px;
+        margin-bottom: 100px; 
+    }
+
+    .Design-henna{
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        padding: 25px;
+        margin-bottom: 50px;
+    }
+
+    .brow img, .Design-henna img, .sob img{
+        width: 300px;
+        height: 300px;
+    }
+    
 
     section{
         
@@ -280,9 +339,12 @@ footer{
     }
 
     #nada img {
-        width: 38px;
+        width: 100px;
         
     }
 
+    #nada img:hover{
+        transform: scale(1.1);
+    }
 
 }

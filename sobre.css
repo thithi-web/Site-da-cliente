@@ -135,8 +135,7 @@ section img{
 }
 
 .tamanho{
-    width: 400px;
-    height: 430px;
+    
     border: none;
     border-radius: 0px 10px 10px;
 }
@@ -151,7 +150,7 @@ section img{
     text-align: center;
     text-decoration: none;
     margin-top: 57px;
-    font-size: 25px;
+    
 }
 
 .metas{
@@ -165,6 +164,121 @@ footer{
     padding-top: 20px;
     font-size: 30px;
     width: auto;
-    height: 200px;
+    height: 40vh;
     background-color: #70394c;
+    color: #f8f3f0;
+    line-height: 50px;
+}
+#nada img{
+    width: 60px;
+    
+}
+
+#nada img:hover{
+    transform: translatey(-20px);
+    transform: translateX(0px);
+    transition: 0.2s ease-in-out;
+    transform: scale(1.1);
+}
+
+@media screen and (max-width: 768px) {
+
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* CABEÇALHO */
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: auto;
+        padding: 15px 10px;
+        gap: 12px;
+        background-color: #70394c;
+    }
+
+    header img {
+        width: 130px;
+        
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        margin: 0;
+        gap: 8px;
+        font-size: 14px;
+    }
+
+    nav a {
+        padding: 6px 8px;
+    }
+
+    /* RODAPÉ */
+    footer {
+        width: 100%;
+        height: auto;
+        min-height: auto;
+        padding: 25px 15px;
+        font-size: 16px;
+        line-height: 1.6;
+        text-align: center;
+    }
+
+    section{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+        width: 100%;
+        gap: 40px;
+        margin-bottom: 20px;
+    }
+
+    section img{
+        width: 370px;
+        height: 400px;
+    }
+
+    .sobre{
+        display: flex;
+        flex-direction: column-reverse;
+        
+    }
+
+    /* RODAPÉ */
+    footer {
+        width: 100%;
+        height: auto;
+        min-height: auto;
+        padding: 25px 15px;
+        font-size: 16px;
+        line-height: 1.6;
+        text-align: center;
+    }
+
+    footer h2 {
+        font-size: 28px;
+        margin-bottom: 8px;
+    }
+
+    #nada img {
+        width: 100px;
+        transform: none !important;
+    }
+
+    #nada img:hover{
+        transform: scale(1.1);
+    }
 }

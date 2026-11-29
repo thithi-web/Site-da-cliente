@@ -24,7 +24,7 @@ body{
   flex-direction: column;
   gap: 100px;
 
-  background-color: #dac0b3;
+  background-color: #f8f3f0;
   z-index: -2;
   
 }
@@ -330,12 +330,69 @@ button:hover{
   text-decoration: line-through;
 }
 
+footer{
+    text-align: center;
+    padding-top: 20px;
+    font-size: 60px;
+    width: auto;
+    height: 40vh;
+
+    line-height: 50px;
+
+    
+}
+
+#nada img{
+    width: 100px;
+    
+}
+
+#nada img:hover{
+    transform: translatey(-20px);
+    transform: translateX(0px);
+    transition: 0.2s ease-in-out;
+}
+
 
 @media(max-width:480px) {
-  .container{
-      padding: 20px;
+/* CABEÇALHO */
+  header {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    padding: 15px 10px;
+    gap: 12px;
+    background-color: #70394c;
   }
+
+  header img {
+    width: 130px;
+          
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    gap: 8px;
+    font-size: 14px;
+}
+
+  nav a {
+    padding: 6px 8px;
+  }
+
+  .container{
+    padding: 20px;
+  }
+
   h1 {
-      font-size: 22px;
+  font-size: 22px;
   }
 }

@@ -14,7 +14,10 @@
 }
 
 body{
-    background-color: #f8f3f0;
+     background-image: url(./imagens/fundo.png);
+    background-size: cover;
+    
+    background-repeat: no-repeat;
 }
 
 p{

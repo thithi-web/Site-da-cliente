@@ -214,26 +214,30 @@ footer{
 
    @media screen and (max-width: 768px) {
 
-    body {
+    html, body {
         width: 100%;
+        max-width: 100%;
         overflow-x: hidden;
+        margin: 0;
+        padding: 0;
     }
 
     /* CABEÇALHO */
-
     header {
-        display: flex;
+        display: flex !important;
         flex-direction: column;
         align-items: center;
         justify-content: center;
+        width: 100%;
         height: auto;
-        padding: 10px;
-        gap: 10px;
+        padding: 15px 10px;
+        gap: 12px;
         background-color: #70394c;
     }
 
     header img {
-        width: 85px;
+        width: 130px;
+        
     }
 
     nav {
@@ -241,188 +245,69 @@ footer{
         flex-wrap: wrap;
         justify-content: center;
         align-items: center;
-        gap: 15px;
+        width: 100%;
         margin: 0;
-        font-size: 13px;
+        gap: 8px;
+        font-size: 14px;
     }
 
     nav a {
-        padding: 5px;
+        padding: 6px 8px;
     }
 
-    /* BOTÃO AGENDAR */
-
-    #bAgendar {
-        position: absolute;
-        top: 300px;
-        left: 50%;
-        transform: translateX(-50%);
-        width: 180px;
-        height: 45px;
-        font-size: 16px;
-        z-index: 2;
-    }
-
-    #bAgendar:hover {
-        font-size: 17px;
-        transform: translateX(-50%) scale(1.05);
-    }
-
-    /* BANNER */
-
-    #banner {
-        display: block;
-        width: 100%;
-        height: 55vh;
-        object-fit: cover;
-        object-position: center;
-        bottom: 0;
-    }
-
-    /* SEÇÕES */
-
-    section {
-        width: 100%;
-        height: auto;
-        min-height: auto;
-        padding: 35px 15px;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    /* APRESENTAÇÃO DA CRIADORA */
-
-    .criadorar {
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        width: 100%;
-        height: auto;
-        gap: 25px;
-        margin: 0;
-    }
-
-    .criadorar img {
-        width: 75%;
-        max-width: 280px;
-        height: 350px;
-    }
-
-    .descrição {
-        width: 100%;
-        height: auto;
-        font-size: 22px;
-        gap: 25px;
-        align-items: center;
-        text-align: center;
-    }
-
-    .descrição h2 {
-        align-self: center;
-    }
-
-    .descrição p {
-        width: 100%;
-        max-width: 350px;
-        text-align: center;
-    }
-
-    .descrição button {
-        align-self: center;
-        width: 160px;
-        height: 50px;
-        font-size: 16px;
-    }
-
-    /* CARROSSEL */
-
-    .container-slider {
-        width: 100%;
-        min-height: auto;
-        gap: 8px;
-    }
-
-    .container-images {
-        width: calc(100% - 90px);
-        min-width: 0;
-        max-width: 100%;
-    }
-
-    .slider-track {
-        height: auto;
-        gap: 10px;
-    }
-
-    .slider {
-        width: 75vw;
-        max-width: 300px;
-        height: 230px;
-    }
-
-    #prev-button,
-    #next-button {
-        width: 35px;
-        height: 35px;
-        flex-shrink: 0;
-    }
-
-    #prev-button img,
-    #next-button img {
-        width: 35px;
-        height: 35px;
-    }
-
-    /* AVALIAÇÃO */
-
-    .avalie {
+    section{
         display: flex;
         flex-direction: column;
-        align-items: center;
-        width: 100%;
-        max-width: 450px;
-        height: auto;
-        min-height: 280px;
-        padding: 20px;
-        gap: 15px;
+        gap: 100px;
     }
 
-    .avaliacao {
-        width: 100%;
-        max-width: 220px;
-        margin-bottom: 10px;
-        text-align: center;
-    }
+    /* SEÇÃO ESTÚDIO */
 
-    .avalie form {
-        display: flex;
+    .estudioLo {
         flex-direction: column;
-        width: 100%;
-        gap: 10px;
+        width: 90%;
+        height: auto;
+        padding: 15px;
+        margin: 0 auto;
     }
 
-    .avalie textarea {
-        width: 100%;
-        max-width: 100%;
-        resize: vertical;
+    .Mapa {
+        display: flex;
+    
+        width: 90%;
+        height: auto;
+        padding: 15px;
+        margin-top: 100px;
+        margin-bottom: 100px;
+        margin-left: auto;
+        transform: translateX(-5%);
     }
+
+    iframe {
+        width: 100%;
+        height: 300px;
+    }
+    
 
     /* RODAPÉ */
-
     footer {
         width: 100%;
         height: auto;
-        min-height: 200px;
-        padding: 25px 10px;
-        font-size: 18px;
-        line-height: 35px;
+        min-height: auto;
+        padding: 25px 15px;
+        font-size: 16px;
+        line-height: 1.6;
+        text-align: center;
     }
 
     footer h2 {
-        font-size: 25px;
+        font-size: 28px;
+        margin-bottom: 8px;
     }
 
     #nada img {
-        width: 45px;
+        width: 38px;
+        
     }
 
 }

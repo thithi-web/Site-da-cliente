@@ -184,6 +184,7 @@ section img{
     align-items: center;
     gap: 40px;
     padding: 60px 10%;
+    margin-bottom: 100px;
 }
 
 .sobrancelha{
@@ -204,7 +205,7 @@ footer{
     padding-top: 20px;
     font-size: 30px;
     width: auto;
-    height: 40vh;
+    height: 45vh;
     background-color: #70394c;
     color: #f8f3f0;
     line-height: 50px;

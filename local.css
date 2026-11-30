@@ -177,6 +177,7 @@ div{
 .Mapa{
     flex-direction: column;
     height: 90vh;
+    margin-bottom: 100px;
     
 }
 iframe{

@@ -115,6 +115,8 @@ a:hover{
     
 }
 
+
+
 #bAgendar{
     background-color: #611e35;
     color: #f8f3f0;
@@ -246,7 +248,8 @@ section{
     min-height: 80vh;
     width: 100%;
     padding: 50px;
-    gap: 0px;
+    gap: 100px;
+    margin-top: 50px;
 
     
 }

@@ -137,6 +137,8 @@ a:hover{
     font-family: "Mona Sans", sans-serif;
     font-optical-sizing: auto;
     font-weight: bold;
+
+    z-index: 1;
 }
 
 #bAgendar:hover{

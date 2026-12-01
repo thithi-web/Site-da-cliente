@@ -1,11 +1,15 @@
 // CONFIGURAÇÕES DO STUDIO
-const NUMERO_WHATSAPP = "5511981063994";
+const NUMERO_WHATSAPP = "5511973750491";
 const HORARIOS_DISPONIVEIS = ["09:00", "10:00", "11:00", "14:00", "15:00", "16:00", "17:00"];
 
 // Horários já agendados (como se alguem já tivesse agendado)
 const agendamentosOcupados = {
     "21/11/2026": ["10:00", "14:00"],
-    "25/11/2026": ["09:00", "16:00"]
+    "25/11/2026": ["09:00", "16:00"],
+    "02/12/2026": ["10:00", "17:00", "15:00", "11:00"],
+    "24/12/2026": ["10:00", "17:00", "15:00"],
+    "25/12/2026": ["10:00", "17:00", "14:00"],
+    "02/01/2027": ["10:00", "17:00"]
 };
 
 let dataAtual = new Date();
